@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Narayana Engineering College Finance Management System
 
 Production-style AI-powered finance automation ERP for **Narayana Engineering College (Autonomous) — Nellore**.
@@ -54,3 +55,7 @@ frontend/
 pip install pandas scikit-learn
 python ai/budget_forecasting.py
 ```
+=======
+# finance-app
+A web-based application for managing student finances and tracking expenses.
+>>>>>>> 306a55d88e0aadb9b7d82580fed666e5918991ce
