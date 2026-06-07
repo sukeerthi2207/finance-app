@@ -1,0 +1,45 @@
+<svg width="800" height="960" viewBox="0 0 800 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="960" fill="url(#sky)"/>
+<rect y="650" width="800" height="310" fill="url(#ground)"/>
+<path d="M0 650H800" stroke="#B98E4C" stroke-width="3" stroke-dasharray="4 14" opacity="0.4"/>
+<path d="M136 166V676" stroke="#7D5D33" stroke-width="20" stroke-linecap="round"/>
+<path d="M138 138C107 200 90 271 86 346" stroke="#DDBE44" stroke-width="50" stroke-linecap="round"/>
+<path d="M160 208C132 264 120 326 120 390" stroke="#E3C85E" stroke-width="34" stroke-linecap="round"/>
+<path d="M664 134V662" stroke="#7D5D33" stroke-width="18" stroke-linecap="round"/>
+<path d="M664 168C691 214 710 272 716 334" stroke="#D9C151" stroke-width="46" stroke-linecap="round"/>
+<path d="M642 228C668 280 680 334 680 392" stroke="#E5CE6C" stroke-width="32" stroke-linecap="round"/>
+<rect x="252" y="618" width="296" height="120" rx="10" fill="#2C2016"/>
+<rect x="274" y="590" width="252" height="54" rx="8" fill="#4A3424"/>
+<path d="M292 590H508L486 522H314L292 590Z" fill="#B5833F"/>
+<path d="M400 204C443.63 204 479 239.37 479 283V374H321V283C321 239.37 356.37 204 400 204Z" fill="url(#goldBody)"/>
+<path d="M360 311C376.324 286.013 419.107 276.666 455 292V489H345V316C349.321 315.649 354.115 314.713 360 311Z" fill="#C79042"/>
+<path d="M437 283C452 273 475 270 494 278C477 244 442 220 401 220C360 220 324 244 307 279C327 270 353 276 369 291C392 279 417 276 437 283Z" fill="#D9A24F"/>
+<circle cx="400" cy="190" r="56" fill="url(#goldFace)"/>
+<path d="M338 179C354 136 394 108 439 112C476 115 509 140 521 173C489 156 462 145 442 139C414 131 384 134 354 148C343 153 332 160 321 169C326 172 332 175 338 179Z" fill="#D8A850"/>
+<path d="M337 243L295 525L355 493L371 349L337 243Z" fill="#D59D4A"/>
+<path d="M463 248L505 532L446 498L430 359L463 248Z" fill="#D39A48"/>
+<path d="M372 386L286 556L344 542L398 454L372 386Z" fill="#E0B35E"/>
+<path d="M428 388L514 560L456 546L402 456L428 388Z" fill="#E2B761"/>
+<path d="M296 516L242 644H314L334 564L296 516Z" fill="#C68F41"/>
+<path d="M504 522L559 644H489L468 570L504 522Z" fill="#C78F42"/>
+<text x="400" y="687" text-anchor="middle" fill="#F5E7C2" font-size="34" font-family="Georgia, serif" letter-spacing="4">WINTERFELL</text>
+<defs>
+<linearGradient id="sky" x1="400" y1="0" x2="400" y2="650" gradientUnits="userSpaceOnUse">
+<stop stop-color="#8CC2F4"/>
+<stop offset="1" stop-color="#DDEFF8"/>
+</linearGradient>
+<linearGradient id="ground" x1="400" y1="650" x2="400" y2="960" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B78A3D"/>
+<stop offset="1" stop-color="#8A642F"/>
+</linearGradient>
+<linearGradient id="goldBody" x1="400" y1="204" x2="400" y2="644" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F0C76B"/>
+<stop offset="0.48" stop-color="#D9A24D"/>
+<stop offset="1" stop-color="#B97F37"/>
+</linearGradient>
+<radialGradient id="goldFace" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(390 170) rotate(47.1211) scale(78.9984)">
+<stop stop-color="#F6D786"/>
+<stop offset="1" stop-color="#C78E40"/>
+</radialGradient>
+</defs>
+</svg>

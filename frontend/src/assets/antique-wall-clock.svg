@@ -1,0 +1,64 @@
+<svg width="800" height="960" viewBox="0 0 800 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="960" fill="#E9ECE7"/>
+<rect x="246" y="170" width="308" height="650" rx="18" fill="url(#clockWood)"/>
+<rect x="285" y="228" width="230" height="502" rx="12" fill="#4A261A" stroke="#1F120D" stroke-width="10"/>
+<rect x="308" y="252" width="184" height="454" rx="8" fill="url(#glassGlow)"/>
+<path d="M254 154H546L570 202H230L254 154Z" fill="#2A1610"/>
+<path d="M270 112C270 91.0132 287.013 74 308 74H492C512.987 74 530 91.0132 530 112V154H270V112Z" fill="#3A2117"/>
+<circle cx="400" cy="126" r="46" fill="#5B3526" stroke="#121212" stroke-width="8"/>
+<path d="M218 194H582" stroke="#20110C" stroke-width="12" stroke-linecap="round"/>
+<rect x="198" y="188" width="44" height="74" rx="18" fill="#20110C"/>
+<rect x="558" y="188" width="44" height="74" rx="18" fill="#20110C"/>
+<rect x="220" y="218" width="38" height="472" rx="19" fill="url(#pillarShade)"/>
+<rect x="542" y="218" width="38" height="472" rx="19" fill="url(#pillarShade)"/>
+<ellipse cx="239" cy="702" rx="30" ry="40" fill="#171010"/>
+<ellipse cx="561" cy="702" rx="30" ry="40" fill="#171010"/>
+<path d="M284 716H516L538 820H262L284 716Z" fill="#2F1A12"/>
+<path d="M358 820H442V876C442 899.196 423.196 918 400 918C376.804 918 358 899.196 358 876V820Z" fill="#21120D"/>
+<circle cx="400" cy="448" r="86" fill="#F9F5ED" stroke="#B98D46" stroke-width="8"/>
+<circle cx="400" cy="448" r="10" fill="#3C2A24"/>
+<path d="M400 448L453 398" stroke="#3C2A24" stroke-width="8" stroke-linecap="round"/>
+<path d="M400 448L374 510" stroke="#3C2A24" stroke-width="8" stroke-linecap="round"/>
+<path d="M400 542V640" stroke="#7F6031" stroke-width="10" stroke-linecap="round"/>
+<circle cx="400" cy="660" r="48" fill="#C89E41" stroke="#8E6A29" stroke-width="10"/>
+<circle cx="400" cy="660" r="23" fill="#F9F5ED"/>
+<path d="M330 342C330 303.34 361.34 272 400 272C438.66 272 470 303.34 470 342V364H330V342Z" fill="#3A2218"/>
+<circle cx="400" cy="322" r="24" fill="#6E4A3A"/>
+<path d="M330 344H470" stroke="#160D09" stroke-width="8"/>
+<g fill="#2D1710">
+<circle cx="338" cy="432" r="4"/>
+<circle cx="346" cy="401" r="4"/>
+<circle cx="367" cy="377" r="4"/>
+<circle cx="397" cy="369" r="4"/>
+<circle cx="431" cy="376" r="4"/>
+<circle cx="455" cy="400" r="4"/>
+<circle cx="462" cy="432" r="4"/>
+<circle cx="455" cy="463" r="4"/>
+<circle cx="431" cy="488" r="4"/>
+<circle cx="400" cy="496" r="4"/>
+<circle cx="369" cy="488" r="4"/>
+<circle cx="346" cy="464" r="4"/>
+</g>
+<text x="395" y="384" text-anchor="middle" fill="#2D1710" font-size="18" font-family="Georgia, serif">XII</text>
+<text x="395" y="520" text-anchor="middle" fill="#2D1710" font-size="18" font-family="Georgia, serif">VI</text>
+<text x="458" y="455" text-anchor="middle" fill="#2D1710" font-size="18" font-family="Georgia, serif">III</text>
+<text x="341" y="455" text-anchor="middle" fill="#2D1710" font-size="18" font-family="Georgia, serif">IX</text>
+<defs>
+<linearGradient id="clockWood" x1="246" y1="170" x2="554" y2="820" gradientUnits="userSpaceOnUse">
+<stop stop-color="#6E402D"/>
+<stop offset="0.42" stop-color="#3D2117"/>
+<stop offset="1" stop-color="#25150E"/>
+</linearGradient>
+<linearGradient id="glassGlow" x1="308" y1="252" x2="492" y2="706" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5E3426"/>
+<stop offset="0.32" stop-color="#2D1710"/>
+<stop offset="0.6" stop-color="#351B12"/>
+<stop offset="1" stop-color="#1B0F0A"/>
+</linearGradient>
+<linearGradient id="pillarShade" x1="220" y1="218" x2="580" y2="690" gradientUnits="userSpaceOnUse">
+<stop stop-color="#090909"/>
+<stop offset="0.5" stop-color="#2A1A16"/>
+<stop offset="1" stop-color="#111111"/>
+</linearGradient>
+</defs>
+</svg>
